@@ -1,0 +1,126 @@
+body{
+  font-family: "saira" ,sans-serif !important;
+}
+
+.logo{
+  font-weight: 600;
+  font-size: 34px !important;
+}
+
+.logo span{
+  color: #FF6600;
+}
+
+.logo i {
+  color: #FF6600;
+}
+
+.text-font{
+  font-size: 23px;
+}
+
+.colorOrange{
+  color: #FF6600;
+}
+
+.kg-btn{
+  background-color: #FF6600 !important;
+  color: white !important;
+}
+
+.Custom-Bg{
+  background: linear-gradient(135deg, #FFF8F0 60%, #FFE8CC 100%) !important; 
+}
+
+
+.customSize{
+  height: 350px;
+  width: 400px;
+}
+
+.Fonts{
+  font-size: 30px;
+}
+
+.card-color{
+   background-color: #ffff !important;
+   border: none !important;
+}
+
+.CustomSize{
+  height: 150px;
+}
+
+.CustomM{
+  margin-top: 70px;
+}
+
+.color1{
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  background-color: black;
+}
+
+.color2{
+   height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  background-color: blue;
+}
+
+.color3{
+   height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  background-color: red;
+}
+
+
+.CustomBG{
+  background-color: #ffff;
+}
+
+.textM{
+  font-size: 40px;
+}
+
+.CustImgSize{
+  height: 80px;
+  width: 80px;
+}
+
+.CustomMLogin{
+  margin-top: 100px;
+}
+
+.customInput{
+  width: 310px  !important;
+}
+
+.CustomForm{
+  border: 1px solid black;
+  height: 300px;
+  width: 400px;
+  border-radius: 10px;
+  margin: auto;
+  margin-top: 100px;
+  background-color: #ffffff;
+}
+.CustomForm button{
+  width: 79% !important;
+}
+.CustomFormR{
+   border: 1px solid black;
+  height: 500px;
+  width: 400px;
+  border-radius: 10px;
+  margin: auto;
+  margin-top: 100px;
+  background-color: #ffffff;
+}
+
+.CustomFormR button{
+  width: 100% !important;
+}
+
